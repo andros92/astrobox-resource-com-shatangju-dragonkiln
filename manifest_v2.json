@@ -1,0 +1,77 @@
+{
+  "item": {
+    "id": "com.shatangju.dragonkiln",
+    "restype": "quick_app",
+    "name": "龙窑小匠",
+    "description": "游戏免费。首次游玩需从网盘下载同名安卓同步器，在手机上解锁一次，之后即可离线游玩。作者可能从同步器下载中获得网盘佣金，用于持续维护和更新游戏。\n\n要烧一只细颈梅瓶，还是一只歪歪扭扭的胖茶罐？在泥坯旁边划一笔，窄口、圆腹、收足都跟着你的手指走。\n\n《龙窑小匠》让你从一团泥开始。给瓶肩刷一圈月白，把游鱼贴在腹部，再点火。按住鼓风，松手降温。瓶口、器腹和底足分三段烧，火候不够的地方会留下一层雾釉，控得准还能烧出一道金边。\n\n可以自由做器，也可以照着十二件样器和每日委托交件。挑一件藏品给朋友看，再把手环递过去，让对方凭记忆捏一件。出窑后切换两件作品，看看谁记住了瓶颈那道弯。备份到手机后，还能把作品存成图片。\n\n首次解锁\n1. 断开其他管理工具与设备的连接，让小米运动健康在后台保持连接。\n2. 打开腕上游戏和手机同步器，允许通信权限。若未弹出授权窗口，点「申请权限」。\n3. 在同步器中点「解锁游戏」，等腕上出现游戏菜单。",
+    "preview": [
+      "media/0.png",
+      "media/1.png",
+      "media/2.png",
+      "media/3.png",
+      "media/4.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/封面.png",
+    "author": [
+      {
+        "name": "17609",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.1.0",
+      "file_name": "downloads/龙窑小匠-RedmiWatch5-eSIM-6-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmrw5xring": {
+      "version": "1.1.0",
+      "file_name": "downloads/龙窑小匠-RedmiWatch5-eSIM-6-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmrw6": {
+      "version": "1.1.0",
+      "file_name": "downloads/龙窑小匠-RedmiWatch5-eSIM-6-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb10": {
+      "version": "1.1.0",
+      "file_name": "downloads/龙窑小匠-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb10nfc": {
+      "version": "1.1.0",
+      "file_name": "downloads/龙窑小匠-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb10p": {
+      "version": "1.1.0",
+      "file_name": "downloads/龙窑小匠-手环9Pro-10Pro-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb11": {
+      "version": "1.1.0",
+      "file_name": "downloads/龙窑小匠-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb11nfc": {
+      "version": "1.1.0",
+      "file_name": "downloads/龙窑小匠-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb9": {
+      "version": "1.1.0",
+      "file_name": "downloads/龙窑小匠-手环9-10-11-1.1.0.rpk",
+      "versionCode": 2
+    },
+    "xmb9p": {
+      "version": "1.1.0",
+      "file_name": "downloads/龙窑小匠-手环9Pro-10Pro-1.1.0.rpk",
+      "versionCode": 2
+    }
+  },
+  "ext": {}
+}
